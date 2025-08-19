@@ -1,0 +1,374 @@
+html{
+    scroll-behavior: smooth;
+}
+*{
+    padding: 0%;
+    margin: 0;
+    box-sizing: border-box;
+}
+h1, h2, h3, h4, h5 {
+    font-family: 'VT323', sans-serif;
+    font-style: normal;
+  }
+:root{
+    --color-fondo: #010186;
+    --color-texto: #fff9f9;
+    --color-secundario: #779bff;
+    --color-seleccion: #c50000;
+}
+/*Temasssss*/
+.theme-sonic{
+    --color-fondo: #010186;
+    --color-texto: #fff9f9;
+    --color-secundario: #779bff;
+    --color-seleccion: #c50000;
+}
+.theme-tails{
+    --color-fondo: orange;
+    --color-texto: #ffffe8;
+    --color-secundario: #09b967;
+    --color-seleccion: #39b1a1;
+}
+.theme-knux{
+    --color-fondo: #860117;
+    --color-texto: #fff9f9;
+    --color-secundario: #ff778e;
+    --color-seleccion: #003ec5;
+}
+.collapse navbar-collapse{
+    font-size: 2rem;
+    color: var(--color-texto)
+}
+.collapse navbar-collapse:hover{
+    color: var(--color-secundario)
+}
+.navbar-expand-lg{
+    background-color: var(--color-fondo);
+}
+.nav-link{
+    margin-left: 10px;
+    margin-left: 10px;
+    color:var(--color-texto);
+    text-transform: uppercase;
+    position:relative;
+    display: inline-block;
+    transition: transform 0.3s ease;
+    padding: 8px 12px;
+}
+.nav-link::after{
+    content: "";
+    position:absolute;
+    left: 0;right: 0%;height: 3px;
+    background-color: var(--color-secundario);
+    transform: scaleX(0);
+    transform-origin: right; transition: transform 0.3s ease;
+    border-radius: 2px;
+}
+.nav-link:hover{
+    color: var(--color-seleccion);
+    transform: translateY(-3px);
+}
+.nav-link:hover::after{
+    transform: scaleX(1);
+    transform-origin: left;
+}
+.dropdown-menu{
+    background-color: var(--color-fondo);
+    border-radius: 10px;
+    border: none;
+    padding: 8px;
+}
+.dropdown-item{
+    color:var(--color-texto);
+    transition: all 0.3s ease;
+    margin: 6px 0;
+}
+.dropdown-item:hover{
+    background-color: transparent;
+    transform: translateY(-3px);
+}
+.dropdown-item.sonk:hover{
+    color: #0d6efd;
+}
+.dropdown-item.tails:hover{
+    color: #f3e0b6;
+}
+.dropdown-item.knucl:hover{
+    color: #fd0d2d;
+}
+.carousel-inner{
+    padding-bottom: 500px;
+}
+.carousel-item{
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+.carousel-item img{
+    height: 100vh;
+    object-fit:cover;
+}
+.carousel-item::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 60%;
+    background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+    pointer-events: none;
+    z-index: 1;
+}
+.carousel-caption{
+    position:absolute;
+    z-index: 2;
+}
+  
+@media (max-width: 768px){
+    .carousel-item img{
+        height: 50vh;
+    }
+}
+.divider{
+    background-image: url(https://xmple.com/wallpaper/checkered-squares-orange-yellow-3840x2160-c2-ff4d00-ffc700-l-160-a-25-f-2.svg);
+    opacity: 70%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.Intro{
+    text-align: justify;
+    line-height: 2em;
+}
+.Personajes{
+    background-image: linear-gradient(rgba(5, 1, 15, 0.904), rgba(0,0,0,0.5)),url(https://i.pinimg.com/736x/26/6d/e3/266de3c419aa8c7828320da89c6f7ba7.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    padding-bottom: 20px;
+}
+.Amigoss{
+    font: size 60px;
+    padding-bottom: 25px;
+}
+.card-hover{
+    border-radius: 20px;
+    overflow: hidden;
+    transition: transform 0.3s ease-in, box-shadow 0.3s ease;
+}
+.card-hover:hover{
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+.card-1 .card-body{
+    background-color: rgb(1, 1, 134);
+}
+.card-1 .card-title{
+    color: rgb(20, 161, 255);
+}
+.card-1 .button-1{
+    background-color: rgb(0, 56, 129);
+    color: rgb(226, 240, 255);
+}
+.card-2 .card-body{
+    background-color: rgb(236, 173, 0);
+}
+.card-2 .card-title{
+    color: rgb(255, 253, 161);
+}
+.card-2 .button-2{
+    color: rgb(255, 246, 231);
+    background-color: rgb(231, 141, 4);
+}
+.card-3 .card-body{
+    background-color: rgb(153, 0, 38);
+}
+.card-3 .card-title{
+    color: rgb(231, 71, 71);
+}
+.card-3 .button-3{
+    color: rgb(255, 246, 231);
+    background-color: rgb(204, 16, 57);
+}
+.modal-content{
+    border-radius: 20px;
+    overflow: hidden;
+}
+.modal-body{
+    text-align: justify;
+}
+.modal-body img{
+    border-radius: 15px;
+    height: 300px;
+}
+.Dibujitos{
+    background-image: linear-gradient(rgba(5, 1, 15, 0.904), rgba(0,0,0,0.5)),url(https://static.vecteezy.com/system/resources/thumbnails/024/500/883/small_2x/abstract-background-with-geometric-shapes-free-vector.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    padding: 50px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.ayuda{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: auto;
+    max-width: max-content;
+    margin: 0 auto;
+}
+#canvas{
+    border: 2px solid azure;
+    border-radius: 10px;
+    background: #fff;
+    width: 600px;
+    height: 400px;
+    display: block;
+}
+.nav{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 15px;
+    background: linear-gradient(to right, rgb(6, 6, 49),rgb(159, 42, 170));
+    border-radius: 15px;
+    border: 3px solid white;
+    max-width:max-content;
+    margin: 0 auto;
+}
+.nav div, button, input{
+    margin: 5px;
+}
+.nav:hover{
+    cursor: pointer;
+}
+button:hover{
+    cursor: pointer;
+}
+.clr{
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    border: 3px solid white;
+    transition: transform .5s;
+    background-color: antiquewhite;
+}
+.clr:hover{
+    transform: scale(1.5);
+}
+.clr:nth-child(1){
+    background-color: rgb(8, 5, 5);
+}
+.clr:nth-child(2){
+    background-color: rgb(204, 23, 53);
+}
+.clr:nth-child(3){
+    background-color: rgb(253, 67, 182);
+}
+.clr:nth-child(4){
+    background-color: #ff8616;
+}
+.clr:nth-child(5){
+    background-color: rgb(1, 1, 134);
+}
+.clr:nth-child(6){
+    background-color: rgb(255, 201, 25);
+}
+.clr:nth-child(7){
+    background-color: rgb(132, 6, 182);
+}
+.clr:nth-child(8){
+    background-color: azure;
+}
+.botoncin{
+    border: none;
+    outline: none;
+    padding: .6em 1em;
+    border-radius: 10px;
+    background-color: rgb(106, 175, 1);
+    color: azure;
+    border: 2px solid azure;
+    font-size: 15px;
+    font-weight: bold;
+}
+.save{
+    background-color: blue;
+}
+input[type="color"]{
+    width: 60px;
+    height: 40px;
+}
+#ageOutputId{
+    color: azure;
+    font-weight: bold;
+    font-size: 15px;
+}
+#ageInputId{
+    background: linear-gradient(to right, rgb(1, 1, 134) 0%,rgb(80, 1, 73) 100% );
+    height: 11px;
+    outline: none;
+    -webkit-appearance: none;
+    cursor: ew-resize;
+    border-radius: 5px;
+    border: 3px solid azure;
+    accent-color: azure;
+}
+.comments{
+    background-image: linear-gradient(rgba(147, 137, 173, 0.904), rgba(216, 216, 216, 0.5)),url(https://st5.depositphotos.com/71034502/61999/v/600/depositphotos_619995914-stock-video-checkerboard-background-video-moving.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    padding-top: 10px;
+    padding-bottom: 20px;
+}
+.comment-small{
+    background-color: white;
+    border-radius: 20px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+.boton-enviar1{
+    background-color: var(--color-secundario);
+    color: var(--color-texto);
+    border: none;
+    transition: transform 0.2s ease-in-out;
+}
+.boton-enviar2{
+    background-color: var(--color-secundario);
+    color: var(--color-texto);
+    border: none;
+    transition: transform 0.2s ease-in-out;
+}
+.boton-enviar1:hover{
+    background-color: var(--color-seleccion);
+}
+.boton-enviar2:hover{
+    transform: scale(1.05);
+    background-color: var(--color-seleccion);
+}
+.foot{
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+}
+footer .form-control {
+  background-color: var(--color-secundario);
+  border: none;
+  color: white;
+}
+footer .form-control:focus {
+  background-color: #f0fcae;
+  color: rgb(1, 1, 134);
+  box-shadow: none;
+  border: 1px solid #0d6efd;
+}
